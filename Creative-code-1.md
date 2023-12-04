@@ -5,6 +5,16 @@
 https://en.wikipedia.org/wiki/Grotesque 
 Ik heb opgezocht wat grotesqu betekent. Het houdt in dat iets raar of gek is.
 
+Ik heb wat inspiratie opgezocht voor abstract gradient
+
+https://www.pinterest.com/pin/294774738121906189/
+https://www.pinterest.com/pin/1069042030275344703/
+https://www.pinterest.com/pin/230387337180317405/
+https://www.pinterest.com/pin/2955555999294758/
+https://www.pinterest.com/pin/1196337390390012/
+https://www.pinterest.com/pin/1829656088081408/
+https://www.pinterest.com/pin/983614374847236239/
+https://www.pinterest.com/pin/236931630389337435/
 
 
 ## Bronnen
