@@ -28,8 +28,23 @@ Ik heb deze optie gekozen.
 ![D2B96065-7725-41F7-BC45-90A897DB1A2E](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/8c8a8349-a513-40b3-9009-9a1af0f5570a)
 Ik heb er een breakdown voor gemaakt.
 
+## Bouwen 
 
+Ik heb de sections een after gegeven waarin als background een gradient zit. Die positioneer ik om de section met position relative en absoltue en top en left. Daarna veberg ik alles behalve de randjes met z index. Via keyframes animeer ik het gradient.
 
+``` js
+@keyframes gradient {
+		0% {
+			background-position: 0%;
+		}
+		50% {
+			background-position: 100%;
+		}
+		100% {
+			background-position: 0%;
+		}
+	}
+```
 
 ## Bronnen
 
