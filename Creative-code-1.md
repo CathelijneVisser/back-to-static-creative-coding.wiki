@@ -17,6 +17,20 @@ https://www.pinterest.com/pin/983614374847236239/
 https://www.pinterest.com/pin/236931630389337435/
 https://www.pinterest.com/pin/450641506474955779/
 
+## Ontwerpen
+
+![5E569CD6-8A3E-4D22-A40D-3D54F0748F12](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/ff196696-20f9-4519-829c-04536284c044)
+Ik heb eerst 3 idee geschetst.
+
+![74970B0A-3356-427E-8D84-5BE32D58DACD](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/8da73034-0ee5-4772-9590-edd38652e0a3)
+Ik heb deze optie gekozen.
+
+![D2B96065-7725-41F7-BC45-90A897DB1A2E](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/8c8a8349-a513-40b3-9009-9a1af0f5570a)
+Ik heb er een breakdown voor gemaakt.
+
+
+
+
 ## Bronnen
 
 https://blurha.sh/
@@ -34,6 +48,3 @@ https://codyhouse.co/nuggets/css-gradient-borders
 
 
 
-![74970B0A-3356-427E-8D84-5BE32D58DACD](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/8da73034-0ee5-4772-9590-edd38652e0a3)
-![D2B96065-7725-41F7-BC45-90A897DB1A2E](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/8c8a8349-a513-40b3-9009-9a1af0f5570a)
-![5E569CD6-8A3E-4D22-A40D-3D54F0748F12](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/ff196696-20f9-4519-829c-04536284c044)
