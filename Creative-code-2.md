@@ -1,7 +1,11 @@
-![image](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/1ca94484-c859-4f96-8bb9-41d8f6dfd080)
+![image](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/1ac7e6ff-8dba-42f2-a359-a72cd87b4d05)
 
 ## Analyseren
 
+
+https://nl.pinterest.com/pin/480055641544401850/
+https://nl.pinterest.com/pin/216454325832430806/
+https://nl.pinterest.com/pin/712835447288664901/
 
 ## Ontwerpen
 
