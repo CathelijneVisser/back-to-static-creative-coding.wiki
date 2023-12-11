@@ -2,6 +2,8 @@
 
 ## Analyseren
 
+https://www.youtube.com/watch?v=4Mp-EQnJSTw&ab_channel=Syntax
+
 https://nl.pinterest.com/pin/480055641544401850/
 https://nl.pinterest.com/pin/216454325832430806/
 https://nl.pinterest.com/pin/712835447288664901/
