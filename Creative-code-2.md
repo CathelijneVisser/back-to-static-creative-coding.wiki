@@ -2,7 +2,6 @@
 
 ## Analyseren
 
-https://www.youtube.com/watch?v=4Mp-EQnJSTw&ab_channel=Syntax
 
 https://nl.pinterest.com/pin/480055641544401850/
 https://nl.pinterest.com/pin/216454325832430806/
@@ -21,3 +20,6 @@ https://nl.pinterest.com/pin/932174822855994722/
 
 
 ## Bronnen
+
+https://www.youtube.com/watch?v=4Mp-EQnJSTw&ab_channel=Syntax
+https://kit.svelte.dev/docs/page-options
