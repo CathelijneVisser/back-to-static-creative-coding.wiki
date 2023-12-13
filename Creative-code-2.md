@@ -17,6 +17,8 @@ https://nl.pinterest.com/pin/932174822855994722/
 
 ## Ontwerpen
 
+![3D35B8BC-D6B2-43EC-81B1-EA3DBDD673C0](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/086a16ff-1ce1-4c2e-a2ec-b72ce8a391f1)
+
 
 ## Bouwen
 
