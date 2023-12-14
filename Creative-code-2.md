@@ -26,17 +26,20 @@ Ik heb de library gsap gebruikt om mijn astronaut rondjes te laten draai als je 
 
 Ik heb dit gedaan door er voor te zorgen dat mijn ufo versleepbaar is via draggable.
 hitTest check of de ufo tegen de astronaut aan is gekomen.
-En dan gebruik ik gsap.from om de astronaut rondjes te laten draaien.
+Dan roep ik een finctie aan waarin de astronaut door middel van gsap.from gaat draaien.
 
 ```js
  Draggable.create(".ufo", { 
             type: "x,y", 
-            onDragEnd: function(e) { 
-                if (this.hitTest(".ufo", ".astronaut")) {              
-                    gsap.from(".astronaut", { rotation: 360, duration: 2, repeat: -1, ease: "none",})
+            onDragEnd: function (e) { 
+                if (this.hitTest(".astronaut")) {    
+                    spin()         
                 }
             }
         })
+        function spin(){
+            gsap.from(".astronaut", { rotation: 360, duration: 2, repeat: -1, ease: "none",})
+        }
 ```
 
 ## Integreren
