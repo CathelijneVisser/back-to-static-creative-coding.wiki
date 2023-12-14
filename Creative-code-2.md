@@ -61,6 +61,7 @@ https://gsap.com/docs/v3/Installation
 https://gsap.com/docs/v3/Installation/guides/Club%20GSAP%20&%20Vercel
 https://gsap.com/community/forums/topic/32951-tweenmaxto-vs-gsapto/
 https://gsap.com/docs/v3/GSAP/Timeline/repeat()/
+https://www.shecodes.io/athena/18058-how-to-use-a-function-to-change-the-value-of-a-global-variable-in-javascript
 https://gsap.com/community/forums/topic/22621-linearease-replacement/
 https://gsap.com/docs/v3/Plugins/Draggable
 https://gsap.com/docs/v3/Plugins/Observer
