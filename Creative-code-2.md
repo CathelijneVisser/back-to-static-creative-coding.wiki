@@ -66,3 +66,4 @@ https://gsap.com/community/forums/topic/22621-linearease-replacement/
 https://gsap.com/docs/v3/Plugins/Draggable
 https://gsap.com/docs/v3/Plugins/Observer
 https://gsap.com/docs/v3/Plugins/Draggable/static.hitTest()/
+https://gsap.com/community/forums/topic/30333-make-an-element-rotate-back-and-forth-and-back-and-forth/
