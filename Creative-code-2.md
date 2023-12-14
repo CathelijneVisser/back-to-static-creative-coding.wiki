@@ -22,7 +22,17 @@ https://nl.pinterest.com/pin/932174822855994722/
 
 ## Bouwen
 
-Ik heb de library gsap gebruikt om mijn astronaut rondjes te laten draai als je er met de ufo tegen aan vliegt. 
+Ik heb de library gsap gebruikt om mijn ufo te laten wobbelen en mijn astronaut rondjes te laten draaien als je er met de ufo tegen aan vliegt. 
+
+Ik heb de ufo laten wobbelen door timeline te gebbruiken. Yoyo zorgt ervoor dat het heen en weer gaat.
+
+```js
+const tl = gsap.timeline({repeat: -1, yoyo: true, onRepeat: () => {tl.invalidate()}});
+
+        tl.to(".ufo", {rotate: "30", duration: 3, ease: "none"})
+        tl.to(".ufo", {rotate: "-30", duration: 3, ease: "none"})
+
+```
 
 Ik heb dit gedaan door er voor te zorgen dat mijn ufo versleepbaar is via draggable.
 hitTest check of de ufo tegen de astronaut aan is gekomen.
