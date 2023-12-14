@@ -22,7 +22,22 @@ https://nl.pinterest.com/pin/932174822855994722/
 
 ## Bouwen
 
+Ik heb de library gsap gebruikt om mijn astronaut rondjes te laten draai als je er met de ufo tegen aan vliegt. 
 
+Ik heb dit gedaan door er voor te zorgen dat mijn ufo versleepbaar is via draggable.
+hitTest check of de ufo tegen de astronaut aan is gekomen.
+En dan gebruik ik gsap.from om de astronaut rondjes te laten draaien.
+
+```js
+ Draggable.create(".ufo", { 
+            type: "x,y", 
+            onDragEnd: function(e) { 
+                if (this.hitTest(".ufo", ".astronaut")) {              
+                    gsap.from(".astronaut", { rotation: 360, duration: 2, repeat: -1, ease: "none",})
+                }
+            }
+        })
+```
 
 ## Bronnen
 
