@@ -39,6 +39,17 @@ En dan gebruik ik gsap.from om de astronaut rondjes te laten draaien.
         })
 ```
 
+## Integreren
+
+Om in vercel gsap te kunnen gebruiken heb ik in mijn .npmrc file het volgende stuk code gezet.
+
+```js
+always-auth=true
+@gsap:registry=https://npm.greensock.com
+//npm.greensock.com/:_authToken=${PRIVJS_TOKEN}
+```
+
+
 ## Bronnen
 
 https://www.youtube.com/watch?v=4Mp-EQnJSTw&ab_channel=Syntax
