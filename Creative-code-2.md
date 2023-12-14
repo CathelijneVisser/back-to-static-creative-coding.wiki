@@ -23,10 +23,13 @@ https://nl.pinterest.com/pin/932174822855994722/
 ## Bouwen
 
 
-## Integreren
-
 
 ## Bronnen
 
 https://www.youtube.com/watch?v=4Mp-EQnJSTw&ab_channel=Syntax
 https://kit.svelte.dev/docs/page-options
+https://gsap.com/docs/v3/Installation
+https://gsap.com/docs/v3/Installation/guides/Club%20GSAP%20&%20Vercel
+https://gsap.com/community/forums/topic/32951-tweenmaxto-vs-gsapto/
+https://gsap.com/docs/v3/GSAP/Timeline/repeat()/
+https://gsap.com/community/forums/topic/22621-linearease-replacement/
