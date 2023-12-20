@@ -22,6 +22,9 @@ https://codepen.io/Pedro-Ondiviela/pen/BaMRQyY
 
 ## Ontwerpen
 
+![B553FAC5-DA38-41CA-8686-8ACA2487C6CD](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/3e7a6c4a-826f-42c1-bcc2-9383e1f24486)
+![064D76E1-EF31-4570-B4CB-070F36EAF65A](https://github.com/CathelijneVisser/back-to-static-creative-coding/assets/112855711/aea61b2f-9c8c-41b4-a2b1-afb5d0e6d663)
+
 
 ## Bouwen
 
