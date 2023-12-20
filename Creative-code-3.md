@@ -28,6 +28,7 @@ https://codepen.io/Pedro-Ondiviela/pen/BaMRQyY
 
 ## Bouwen
 
+Ik heb van code van Sanne t hooft gekopieerd om het hoofd te maken omdat ik daar niet te veel tijd aan wou besteden.
 
 ## Intergreren
 
