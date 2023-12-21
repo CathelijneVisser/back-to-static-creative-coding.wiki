@@ -153,5 +153,7 @@ box-shadow:
 	40em 35em hsl(264 100% 50%);
 ```
 
+Ik heb ```js mix-blend-mode: difference; ``` gebruikt om de kleuren te laten mengen.
+En ik heb met keyframes de ademhaling gestimuleerd.
 
 ## Bronnen
